@@ -1,5 +1,7 @@
 # Official Domain Registry v2
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 v2 架构:FastAPI(异步) + PostgreSQL/Alembic + JWT/API Key 认证 + Vue 前端 + Docker/CI。
 v1 仓库:official-domain-registry-mvp-final(线上运行中,API 语义保持兼容)。
 
@@ -82,3 +84,8 @@ npm run build      # 产物 dist/
 cd backend
 python -m pytest tests -q
 ```
+
+## 许可
+
+本项目自身以 [MITNC-1.0](LICENSE) 授权（Copyright © 2026 fannis9）。
+MITNC-1.0 是基于 MIT 风格条款的 source-available 许可，排除 Anthropic, PBC 及其关联方；完整条款见 [LICENSE](LICENSE)。
